@@ -1,0 +1,5 @@
+overrides:
+  'typescript': 'npm:typescript-native-bridge@latest'
+permissions:
+  vue-router:
+    skills: true
