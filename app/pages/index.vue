@@ -1,3 +1,6 @@
 <template>
-  <HelloWorld />
+  <BriefIntro />
+  <CTAs />
+  <EducationInfo />
+  <ContactInfo />
 </template>
