@@ -1,0 +1,3 @@
+<template>
+    <ComingSoon></ComingSoon>
+</template>
