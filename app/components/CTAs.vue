@@ -42,7 +42,7 @@ const ctas = [
         to: '/lab',
         title: 'Engineering Lab',
         description:
-            'Self-hosted experiments, Linux automation, IaC playbooks, and infrastructure notes from my homelab.',
+            'Self-hosted experiments, Side projects, hardware tinkering, and things I built just to see how they work (from automotive CAN-bus reverse-engineering to custom Linux kernels and self-hosted tools.',
         action: 'Explore my lab',
         icon: 'mdi-test-tube',
         color: '#8B5CF6',
@@ -51,7 +51,7 @@ const ctas = [
         to: '/cv',
         title: 'Experience',
         description:
-            'My internships at FelCloud, ETAP, and DataSoil SA covering DevOps gating, SNMP monitoring, and full-stack systems.',
+            "Internships, education, certifications, and more..",
         action: 'See my experience',
         icon: 'mdi-briefcase-outline',
         color: '#10B981',

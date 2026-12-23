@@ -2,7 +2,7 @@
     <v-card class="mx-auto my-8 pa-2" max-width="800" rounded="0" elevation="2" style="border-top: 3px solid #3B82F6">
         <v-card-title class="d-flex align-center ga-2 text-h6 font-weight-bold px-4 pt-4 pb-2">
             <v-icon icon="mdi-card-account-mail-outline" size="22" color="#3B82F6" />
-            Contact
+            Get in touch
         </v-card-title>
 
         <v-list class="bg-transparent py-1" lines="two">
