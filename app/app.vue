@@ -12,7 +12,11 @@
         <v-btn class="ma-2" icon="mdi-theme-light-dark" variant="text" location="top right" position="absolute"
           style="z-index: 10" @click="$vuetify.theme.cycle()" />
 
-        <NuxtPage />
+        <div class="page-scroll-container">
+          <v-pull-to-refresh :pull-down-threshold="64" @load="handleRefresh">
+            <NuxtPage />
+          </v-pull-to-refresh>
+        </div>
       </v-main>
     </div>
   </v-app>
@@ -25,6 +29,15 @@ const items = [
   { to: '/lab', text: 'Engineering Lab', icon: 'mdi-test-tube', activeIcon: 'mdi-test-tube' },
   { to: '/cv', text: 'Curriculum Vitae', icon: 'mdi-file-account-outline', activeIcon: 'mdi-file-account' },
 ]
+
+async function handleRefresh({ done }) {
+  try {
+    await refreshNuxtData()
+    done('ok')
+  } catch {
+    done('error')
+  }
+}
 </script>
 
 <style scoped>
@@ -50,6 +63,12 @@ const items = [
   width: 96px;
   padding: 16px 0;
   border-radius: 8px;
+}
+
+/* v-pull-to-refresh requires a scrollable wrapper */
+.page-scroll-container {
+  height: calc(100vh - 16px);
+  overflow-y: auto;
 }
 
 /* Mobile (Vuetify smAndDown = < 960px) */
@@ -87,6 +106,10 @@ const items = [
 
   .app-main {
     padding-bottom: 84px !important;
+  }
+
+  .page-scroll-container {
+    height: calc(100dvh - 84px);
   }
 }
 </style>
