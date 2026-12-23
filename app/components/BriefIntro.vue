@@ -2,7 +2,8 @@
     <v-card class="mx-auto my-8 pa-4" max-width="800" rounded="0" elevation="2" style="border-top: 3px solid #3B82F6">
         <v-row align="center" no-gutters>
             <v-col cols="12" sm="4" class="pa-2">
-                <v-img src="/assets/rayen.png" alt="Mohamed Rayen Zaafouri" aspect-ratio="1" cover />
+                <v-img src="/assets/rayen.png" alt="Mohamed Rayen Zaafouri" aspect-ratio="1" cover
+                    image-class="rounded-pill" />
             </v-col>
 
             <v-col cols="12" sm="8" class="pa-2 pl-sm-6">
