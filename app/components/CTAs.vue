@@ -42,7 +42,7 @@ const ctas = [
         to: '/lab',
         title: 'Engineering Lab',
         description:
-            'Self-hosted experiments, Side projects, hardware tinkering, and things I built just to see how they work (from automotive CAN-bus reverse-engineering to custom Linux kernels and self-hosted tools.',
+            'Self-hosted experiments, Side projects, hardware tinkering, and things I built just to see how they work (from automotive CAN-bus reverse-engineering to custom Linux kernels and self-hosted tools).',
         action: 'Explore my lab',
         icon: 'mdi-test-tube',
         color: '#8B5CF6',

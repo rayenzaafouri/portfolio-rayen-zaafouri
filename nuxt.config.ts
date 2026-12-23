@@ -4,11 +4,13 @@ import { presetVuetify } from 'unocss-preset-vuetify'
 export default defineNuxtConfig({
   compatibilityDate: '2025-12-21',
   devtools: { enabled: true },
+  
 
   // ssr: false,
   modules: ['@nuxt/fonts', '@unocss/nuxt', 'vuetify-nuxt-module', '@nuxt/eslint', '@nuxtjs/i18n', '@pinia/nuxt'],
 
   app: {
+    pageTransition: { name: 'page', mode: 'out-in' },
     head: {
       link: [
         { rel: 'stylesheet', href: '/layers.css' },
